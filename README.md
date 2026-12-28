@@ -83,17 +83,6 @@ I'm passionate about building scalable data pipelines, working with modern data 
 
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Avinash-Savaliya-5&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=22D3EE&text_color=FFFFFF" alt="Avinash's GitHub Stats"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Avinash-Savaliya-5&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=FFFFFF" alt="Top Languages"/>
-
-</div>
----
-
 ## 🤝 Let's Connect
 
 I'm always interested in connecting with fellow developers, data engineers, and technology enthusiasts.
