@@ -91,12 +91,7 @@ I'm passionate about building scalable data pipelines, working with modern data 
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Avinash-Savaliya-5&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=FFFFFF" alt="Top Languages"/>
 
-<br/>
-
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=Avinash-Savaliya-5&theme=tokyonight&hide_border=true&background=0D1117&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE" alt="GitHub Streak"/>
-
 </div>
-
 ---
 
 ## 🤝 Let's Connect
